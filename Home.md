@@ -2,12 +2,12 @@
 
 1. make sure the robot connects to Robot network...
 1. install dependencies:
-  1. `sudo apt-get install python-pip`
-  1. `sudo pip install -U autobahn trollius`
+    1. `sudo apt-get install python-pip`
+    1. `sudo pip install -U autobahn trollius`
 1. create a catkin workspace:
-  1. `mkdir -p ~/schools/src`
-  1. `cd ~/schools/src`
-  1. `catkin_init_workspace .`
+    1. `mkdir -p ~/schools/src`
+    1. `cd ~/schools/src`
+    1. `catkin_init_workspace .`
 1. clone the repository: `git clone https://github.com/LCAS/robot_blockly`
 1. `catkin_make -C ..`
 

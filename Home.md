@@ -10,7 +10,7 @@
     1. `mkdir -p ~/schools/src`
     1. `cd ~/schools/src`
     1. `catkin_init_workspace .`
-1. clone the repository: `git clone https://github.com/LCAS/robot_blockly.git`
+1. clone the repository: `git clone --recurse-submodules https://github.com/LCAS/robot_blockly.git`
 1. `catkin_make -C ..`
 
 

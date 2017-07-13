@@ -4,6 +4,8 @@
 1. install dependencies:
     1. `sudo apt-get install python-pip`
     1. `sudo pip install -U autobahn trollius`
+1. change user to computing:
+    1. 'su - computing' (password: computing)
 1. create a catkin workspace:
     1. `mkdir -p ~/schools/src`
     1. `cd ~/schools/src`

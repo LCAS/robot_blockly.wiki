@@ -14,9 +14,10 @@
 
 # starting this all up
 * login via `ssh computing@IP`
-* `source ~/schools/devel/setup.bash`
 * start a `tmux` session (re-connect later to that session with `tmux a`
 * in the first window launch `roslaunch uol_turtlebot_common turtlebot.launch`
 * create a second window in tmux with `[ctrl-b] c` (you can switch between windows with `[ctrl-b] p` and `[ctrl-b] n`)
-
+* `source ~/schools/devel/setup.bash`
+* `roslaunch robot_blockly robot_blockly.launch`
+* detach the tmux session via `[ctrl-b] d`
 

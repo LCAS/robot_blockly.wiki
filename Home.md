@@ -1,0 +1,22 @@
+# Installing on our turtlebots
+
+1. make sure the robot connects to Robot network...
+1. install dependencies:
+  1. `sudo apt-get install python-pip`
+  1. `sudo pip install -U autobahn trollius`
+1. create a catkin workspace:
+  1. `mkdir -p ~/schools/src`
+  1. `cd ~/schools/src`
+  1. `catkin_init_workspace .`
+1. clone the repository: `git clone https://github.com/LCAS/robot_blockly`
+1. `catkin_make -C ..`
+
+
+# starting this all up
+* login via `ssh computing@IP`
+* `source ~/schools/devel/setup.bash`
+* start a `tmux` session (re-connect later to that session with `tmux a`
+* in the first window launch `roslaunch uol_turtlebot_common turtlebot.launch`
+* create a second window in tmux with `[ctrl-b] c` (you can switch between windows with `[ctrl-b] p` and `[ctrl-b] n`)
+
+

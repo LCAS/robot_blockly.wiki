@@ -23,3 +23,7 @@
 * `roslaunch robot_blockly robot_blockly.launch`
 * detach the tmux session via `[ctrl-b] d`
 
+
+# resetting the bumpers if hit
+A useful command...
+* `rosservice call /reset_bumber_stop`

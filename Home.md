@@ -14,7 +14,7 @@
 1. `catkin_make -C ..`
 
 
-# starting this all up
+# starting this all up manually
 * login via `ssh computing@IP`
 * start a `tmux` session (re-connect later to that session with `tmux a`
 * in the first window launch `roslaunch uol_turtlebot_common turtlebot.launch`
@@ -22,6 +22,20 @@
 * `source ~/schools/devel/setup.bash`
 * `roslaunch robot_blockly robot_blockly.launch`
 * detach the tmux session via `[ctrl-b] d`
+
+
+# setup to start automatically on login
+* On robot (will need to connect screen/keyboard/...)
+* change user to computing:
+    * `su - computing` (password: computing)
+* go to the setup script:
+    * `cd schools/src/robot_blockly/`
+* run the script:
+    * `sudo ./blockly_setup.sh`
+* This should now be set up to startup the blockly components automatically when the turtlebot starts!
+* Access the web interface with `<IP_OF_ROBOT>:1036`
+* To disable autostart (from computing user):
+    * `sudo rm /home/turtlebot/.config/autostart/turtlebot_blockly.desktop`
 
 
 # resetting the bumpers if hit

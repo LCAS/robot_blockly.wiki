@@ -26,13 +26,13 @@
 
 # setup to start automatically on login
 * On robot (will need to connect screen/keyboard/...)
-* go to the setup script:
+* go to the setup script (from turtlebot user):
     * `cd /home/computing/schools/src/robot_blockly/`
 * run the script:
     * `./blockly_setup.sh`
 * This should now be set up to startup the blockly components automatically when the turtlebot starts!
 * Access the web interface with `<IP_OF_ROBOT>:1036`
-* To disable autostart (from computing user):
+* To disable autostart (from turtlebot user):
     * `sudo rm /home/turtlebot/.config/autostart/turtlebot_blockly.desktop`
 
 

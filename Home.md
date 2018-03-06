@@ -12,6 +12,7 @@
     1. `catkin_init_workspace .`
 1. clone the repository: `git clone --recurse-submodules https://github.com/LCAS/robot_blockly.git`
 1. `catkin_make -C ..`
+1. `exit` (back to turtlebot user)
 1. run setup script:
     1. `cd /home/computing/schools/src/robot_blockly/`
     1. `./blockly_setup.sh`

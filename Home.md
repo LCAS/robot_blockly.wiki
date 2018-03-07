@@ -16,11 +16,17 @@
 1. run setup script:
     1. `cd /home/computing/schools/src/robot_blockly/`
     1. `./blockly_setup.sh`
+1. _Optional:_ Setup autoconnect to unifi-lcas wifi network, assuming it is present
+    1. in wicd-curses select the unifi-lcas network
+    1. use DHCP Hostname (robot name should already be present)
+    1. auto connect to this network
+    1. save config with `F10`
+    1. If necessary, disable auto-connect to the Robot network
 
 
 # Launch
 
-1. After robot startup, see list of robots at: [http://lncn.eu/gjm4](http://lncn.eu/gjm4)
+1. After robot startup, see list of robots at: [http://lncn.eu/gjm4](http://lncn.eu/gjm4) or [http://lcas.lincoln.ac.uk/iptracker](http://lcas.lincoln.ac.uk/iptracker)
 1. Access tmule dashboard page: `[robot-name].network.uni:9999`
 1. Start the services:
     1. turtlebot launch

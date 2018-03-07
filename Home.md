@@ -1,5 +1,7 @@
 # Installing on our turtlebots
 
+Assumes login as turtlebot user (password: ros)
+
 1. make sure the robot connects to Robot network...
 1. install dependencies:
     1. `sudo apt-get install python-pip`
@@ -49,20 +51,5 @@
 
 
 # resetting the bumpers if hit
-A useful command...
+A useful command (login via ssh)...
 * `rosservice call /reset_bumber_stop`
-
-
-
-# OLD, NOT USED - setup to start automatically on login
-* On robot (will need to connect screen/keyboard/...)
-* go to the setup script (from turtlebot user):
-    * `cd /home/computing/schools/src/robot_blockly/`
-* run the script:
-    * `./blockly_setup.sh`
-* This should now be set up to startup the blockly components automatically when the turtlebot starts!
-* Access the web interface with `<IP_OF_ROBOT>:1036`
-* To disable autostart (from turtlebot user):
-    * `sudo rm /home/turtlebot/.config/autostart/turtlebot_blockly.desktop`
-
-
